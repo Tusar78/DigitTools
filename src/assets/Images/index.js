@@ -6,6 +6,7 @@ import rocketImg from "./rocket.png";
 import userImg from "./user.png";
 import logoImg from "./logo.svg";
 import logoLightImg from "./logo-light.svg";
+import ringImg from "./ring.png";
 
 // Products Photo
 import designToolImg from "./products/design-tool.png";
@@ -29,5 +30,6 @@ export {
   socialMediaImg,
   writingImg,
   logoImg,
-  logoLightImg
+  logoLightImg,
+  ringImg
 };

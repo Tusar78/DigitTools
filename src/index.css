@@ -15,6 +15,7 @@
   --color-dglSecondary: #4f39f6;
   --color-dglTertiary: #627382;
   --color-dglBorder: #f2f2f2; 
+  --color-dglLight: #E1E7FF; 
 
   /* --- Gradients --- */
   --gradient-primary: linear-gradient(
@@ -54,7 +55,7 @@
   --text-h5--letter-spacing: 0;
 
   --text-large: 16px;
-  --text-large--line-height: 24px;
+  --text-large--line-height: 28px;
   --text-large--letter-spacing: 0;
 
   --text-regular: 16px;
@@ -92,7 +93,7 @@
     --text-h5--letter-spacing: 0;
 
     --text-large: 18px;
-    --text-large--line-height: 20px;
+    --text-large--line-height: 28x;
     --text-large--letter-spacing: 0;
 
     --text-regular: 16px;
@@ -131,7 +132,7 @@
     --text-h5--letter-spacing: 0;
 
     --text-large: 18px;
-    --text-large--line-height: 20px;
+    --text-large--line-height: 28px;
     --text-large--letter-spacing: 0;
 
     --text-regular: 16px;
