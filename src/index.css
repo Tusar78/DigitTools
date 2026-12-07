@@ -1,56 +1,64 @@
 /* ============================
    FONT FACES
 ============================ */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
 
 @import "tailwindcss";
 @plugin "daisyui";
-
-
 
 /* ============================
    THEME VARIABLES
 ============================ */
 @theme {
   /* --- Colors --- */
-  --color-bpl: #131313;
-  --color-bplSec: #E7FE29;
+  --color-dglPrimary: #101727;
+  --color-bplSecondary: #4f39f6;
+  --color-bplTertiary: #627382;
+
+  /* --- Gradients --- */
+  --gradient-primary: linear-gradient(
+    to bottom,
+    rgba(79, 57, 246, 1) 0%,
+    rgba(149, 20, 250, 1) 100%
+  );
 
   /* --- Font Families --- */
-  --font-sora: "Sora", sans-serif;
-  --font-inter: "Inter", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
 
   /* ============================
      FONT SIZES (Mobile First / Default)
   ============================ */
-  --text-h1: 34px;
-  --text-h1--line-height: 44px;
-  --text-h1--letter-spacing: 0em;
+  --text-h1: 36px;
+  --text-h1--line-height: 46px;
+  --text-h1--letter-spacing: 0;
 
-  --text-h2: 26px;
-  --text-h2--line-height: 34px;
-  --text-h2--letter-spacing: 0em;
+  --text-h2: 32px;
+  --text-h2--line-height: 40px;
+  --text-h2--letter-spacing: 0;
 
-  --text-h3: 22px;
-  --text-h3--line-height: 30px;
-  --text-h3--letter-spacing: 0em;
-  
-  --text-h4: 18px;
+  --text-h3: 28px;
+  --text-h3--line-height: 36px;
+  --text-h3--letter-spacing: 0;
+
+  --text-h4: 24px;
+  --text-h4--line-height: 32px;
+  --text-h4--letter-spacing: 0;
+
+  --text-h4: 20px;
   --text-h4--line-height: 28px;
-  --text-h4--letter-spacing: 0em;
-  
+  --text-h4--letter-spacing: 0;
+
+  --text-h5: 18px;
+  --text-h5--line-height: 26px;
+  --text-h5--letter-spacing: 0;
+
   --text-large: 16px;
   --text-large--line-height: 24px;
-  --text-large--letter-spacing: 0em;
-  
+  --text-large--letter-spacing: 0;
+
   --text-regular: 16px;
-  --text-regular--line-height: 20px;
-  --text-regular--letter-spacing: 0em;
-  
-  --text-small: 14px;
-  --text-small--line-height: 20px;
-  --text-small--letter-spacing: 0em;
+  --text-regular--line-height: 24px;
+  --text-regular--letter-spacing: 0;
 }
 
 /* ============================
@@ -58,33 +66,37 @@
 ============================ */
 @variant md {
   :root {
-  --text-h1: 36px;
-  --text-h1--line-height: 52px;
-  --text-h1--letter-spacing: 0em;
+    --text-h1: 48px;
+    --text-h1--line-height: 58px;
+    --text-h1--letter-spacing: 0;
 
-  --text-h2: 28px;
-  --text-h2--line-height: 38px;
-  --text-h2--letter-spacing: 0em;
+    --text-h2: 44px;
+    --text-h2--line-height: 52px;
+    --text-h2--letter-spacing: 0;
 
-  --text-h3: 24px;
-  --text-h3--line-height: 32px;
-  --text-h3--letter-spacing: 0em;
-  
-  --text-h4: 22px;
-  --text-h4--line-height: 26px;
-  --text-h4--letter-spacing: 0em;
-  
-  --text-large: 18px;
-  --text-large--line-height: 24px;
-  --text-large--letter-spacing: 0em;
-  
-  --text-regular: 16px;
-  --text-regular--line-height: 20px;
-  --text-regular--letter-spacing: 0em;
-  
-  --text-small: 14px;
-  --text-small--line-height: 20px;
-  --text-small--letter-spacing: 0em;
+    --text-h3: 40px;
+    --text-h3--line-height: 48px;
+    --text-h3--letter-spacing: 0;
+
+    --text-h4: 30px;
+    --text-h4--line-height: 38px;
+    --text-h4--letter-spacing: 0;
+
+    --text-h4: 22px;
+    --text-h4--line-height: 30px;
+    --text-h4--letter-spacing: 0;
+
+    --text-h5: 22px;
+    --text-h5--line-height: 30px;
+    --text-h5--letter-spacing: 0;
+
+    --text-large: 18px;
+    --text-large--line-height: 20px;
+    --text-large--letter-spacing: 0;
+
+    --text-regular: 16px;
+    --text-regular--line-height: 24px;
+    --text-regular--letter-spacing: 0;
   }
 }
 
@@ -93,34 +105,38 @@
 ============================ */
 @variant lg {
   :root {
-  --text-h1: 40px;
-  --text-h1--line-height: 60px;
-  --text-h1--letter-spacing: 0em;
+    --text-h1: 72px;
+    --text-h1--line-height: 84px;
+    --text-h1--letter-spacing: 0;
 
-  --text-h2: 32px;
-  --text-h2--line-height: 40px;
-  --text-h2--letter-spacing: 0em;
+    --text-h2: 60px;
+    --text-h2--line-height: 82px;
+    --text-h2--letter-spacing: 0;
 
-  --text-h3: 28px;
-  --text-h3--line-height: 36px;
-  --text-h3--letter-spacing: 0em;
-  
-  --text-h4: 24px;
-  --text-h4--line-height: 28px;
-  --text-h4--letter-spacing: 0em;
-  
-  --text-large: 20px;
-  --text-large--line-height: 26px;
-  --text-large--letter-spacing: 0em;
-  
-  --text-regular: 16px;
-  --text-regular--line-height: 20px;
-  --text-regular--letter-spacing: 0em;
-  
-  --text-small: 14px;
-  --text-small--line-height: 20px;
-  --text-small--letter-spacing: 0em;
-}
+    --text-h3: 48px;
+    --text-h3--line-height: 66px;
+    --text-h3--letter-spacing: 0;
+
+    --text-h4: 40px;
+    --text-h4--line-height: 48px;
+    --text-h4--letter-spacing: 0;
+
+    --text-h4: 24px;
+    --text-h4--line-height: 33px;
+    --text-h4--letter-spacing: 0;
+
+    --text-h5: 20px;
+    --text-h5--line-height: 28px;
+    --text-h5--letter-spacing: 0;
+
+    --text-large: 18px;
+    --text-large--line-height: 20px;
+    --text-large--letter-spacing: 0;
+
+    --text-regular: 16px;
+    --text-regular--line-height: 24px;
+    --text-regular--letter-spacing: 0;
+  }
 }
 
 /* ============================
@@ -128,9 +144,9 @@
 ============================ */
 @utility container-regular {
   /* 1240px content + 1rem left padding + 1rem right padding = 1240px + 2rem total */
-    width: 100%;
-    max-width: 1320px;
-    margin: auto;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
 }
 
 @utility global-padding {
@@ -149,8 +165,8 @@
 }
 
 body {
-  font-family: var(--font-sora);
+  font-family: var(--font-manrope);
   font-weight: 400;
   font-size: var(--text-regular);
-  color: var(--color-bpl);
+  color: var(--color-dglPrimary);
 }
