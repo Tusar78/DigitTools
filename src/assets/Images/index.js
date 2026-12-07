@@ -4,6 +4,8 @@ import packageImg from "./package.png";
 import playImg from "./Play.png";
 import rocketImg from "./rocket.png";
 import userImg from "./user.png";
+import logoImg from "./logo.svg";
+import logoLightImg from "./logo-light.svg";
 
 // Products Photo
 import designToolImg from "./products/design-tool.png";
@@ -25,5 +27,7 @@ export {
   portfolioImg,
   shoppingCartImg,
   socialMediaImg,
-  writingImg
+  writingImg,
+  logoImg,
+  logoLightImg
 };

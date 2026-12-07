@@ -12,12 +12,13 @@
 @theme {
   /* --- Colors --- */
   --color-dglPrimary: #101727;
-  --color-bplSecondary: #4f39f6;
-  --color-bplTertiary: #627382;
+  --color-dglSecondary: #4f39f6;
+  --color-dglTertiary: #627382;
+  --color-dglBorder: #f2f2f2; 
 
   /* --- Gradients --- */
   --gradient-primary: linear-gradient(
-    to bottom,
+    to right,
     rgba(79, 57, 246, 1) 0%,
     rgba(149, 20, 250, 1) 100%
   );
