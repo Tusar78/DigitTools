@@ -10,7 +10,7 @@ const StepCard = ({step, icon, title, description}) => {
       <div className="sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-[100px] lg:h-[100px] p-5 bg-[image:var(--gradient-primary-10)] rounded-full">
         <img className="w-full h-full" src={icon} alt="Step Card Icon" />
       </div>
-      <h3 className="text-h4 font-bold text-dglPrimary">{title}</h3>
+      <h3 className="text-h5 font-bold text-dglPrimary">{title}</h3>
       <span className="text-regular text-dglTertiary">
         {description}
       </span>

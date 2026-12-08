@@ -1,15 +1,16 @@
-import React, { Children } from "react";
-
-const Button = ({ children, size }) => {
-  console.log(size);
+const Button = ({ children, size, width, textColor, bgColor }) => {
+  console.log(textColor);
+  console.log(bgColor);
 
   return size === "medium" ? (
-    <button className="bg-[image:var(--gradient-primary)] rounded-full text-white font-semibold py-[14px] px-[15px] cursor-pointer">
-      {children}
+    <button
+      className={`${bgColor} rounded-full font-semibold py-[14px] px-[15px] cursor-pointer ${width === "full" ? "w-full" : ""} `}
+    >
+      <span className={`${textColor}`}>{children}</span>
     </button>
   ) : (
-    <button className="bg-[image:var(--gradient-primary)] rounded-full text-white font-semibold py-[12.5px] px-4 cursor-pointer">
-      {children}
+    <button className={`${bgColor}  rounded-full font-semibold py-[12.5px] px-4 cursor-pointer`}>
+      <span className={`${textColor}`}>{children}</span>
     </button>
   );
 };

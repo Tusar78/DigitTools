@@ -52,13 +52,13 @@
   --text-h4--line-height: 32px;
   --text-h4--letter-spacing: 0;
 
-  --text-h4: 20px;
-  --text-h4--line-height: 28px;
-  --text-h4--letter-spacing: 0;
-
-  --text-h5: 18px;
-  --text-h5--line-height: 26px;
+  --text-h5: 20px;
+  --text-h5--line-height: 28px;
   --text-h5--letter-spacing: 0;
+
+  --text-h6: 18px;
+  --text-h6--line-height: 26px;
+  --text-h6--letter-spacing: 0;
 
   --text-large: 16px;
   --text-large--line-height: 28px;
@@ -90,13 +90,13 @@
     --text-h4--line-height: 38px;
     --text-h4--letter-spacing: 0;
 
-    --text-h4: 22px;
-    --text-h4--line-height: 30px;
-    --text-h4--letter-spacing: 0;
-
     --text-h5: 22px;
     --text-h5--line-height: 30px;
     --text-h5--letter-spacing: 0;
+
+    --text-h6: 22px;
+    --text-h6--line-height: 30px;
+    --text-h6--letter-spacing: 0;
 
     --text-large: 18px;
     --text-large--line-height: 28x;
@@ -129,13 +129,13 @@
     --text-h4--line-height: 48px;
     --text-h4--letter-spacing: 0;
 
-    --text-h4: 24px;
-    --text-h4--line-height: 33px;
-    --text-h4--letter-spacing: 0;
-
-    --text-h5: 20px;
-    --text-h5--line-height: 28px;
+    --text-h5: 24px;
+    --text-h5--line-height: 33px;
     --text-h5--letter-spacing: 0;
+
+    --text-h6: 20px;
+    --text-h6--line-height: 28px;
+    --text-h6--letter-spacing: 0;
 
     --text-large: 18px;
     --text-large--line-height: 28px;
