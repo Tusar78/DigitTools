@@ -36,7 +36,7 @@ const Hero = () => {
                 </p>
               </div>
               <div className="flex items-center gap-4 flex-wrap">
-                <Button size="medium">Explore Products</Button>
+                <Button size="medium" textColor='text-white' bgColor='bg-[image:var(--gradient-primary)]' >Explore Products</Button>
                 <a
                   href="#"
                   className="p-[1px] bg-[image:var(--gradient-primary)] rounded-full overflow-hidden"
