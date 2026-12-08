@@ -7,6 +7,7 @@ import userImg from "./user.png";
 import logoImg from "./logo.svg";
 import logoLightImg from "./logo-light.svg";
 import ringImg from "./ring.png";
+import promoVideo from "./promoVideo.mp4";
 
 // Products Photo
 import designToolImg from "./products/design-tool.png";
@@ -31,5 +32,6 @@ export {
   writingImg,
   logoImg,
   logoLightImg,
-  ringImg
+  ringImg,
+  promoVideo
 };

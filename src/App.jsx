@@ -1,6 +1,7 @@
 import React from 'react';
 import Navbar from './Components/Navbar/Navbar';
 import Hero from './Components/Hero/Hero';
+import Stat from './Components/Stat/Stat';
 
 // Navigation Path
 const navItems = [
@@ -36,6 +37,7 @@ const App = () => {
     <div className='main'>
       <Navbar navItems={navItems} />
       <Hero />
+      <Stat />
     </div>
   );
 };
