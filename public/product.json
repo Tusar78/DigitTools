@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "name": "Starter Resume Kit",
+    "description": "Essential single-page resume templates designed for fresh graduates and entry-level applicants.",
+    "price": 19,
+    "period": "one-time",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "25+ modern templates",
+      "ATS optimization",
+      "Export to PDF & DOCX"
+    ],
+    "icon": "file-text"
+  },
+  {
+    "id": 2,
+    "name": "Pro Career Builder",
+    "description": "Complete resume, cover letter, and portfolio suite with real-time AI keyword scoring.",
+    "price": 15,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "100+ templates",
+      "ATS optimization",
+      "AI bullet point writer",
+      "Export to PDF"
+    ],
+    "icon": "briefcase"
+  },
+  {
+    "id": 3,
+    "name": "Executive Suite Annual",
+    "description": "Full-year unlimited access to executive CVs, LinkedIn optimization guides, and priority review.",
+    "price": 119,
+    "period": "yearly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Unlimited resume versions",
+      "LinkedIn profile audit",
+      "Custom domain portfolio",
+      "Priority 24/7 support"
+    ],
+    "icon": "award"
+  },
+  {
+    "id": 4,
+    "name": "Tech & Developer Pack",
+    "description": "Clean, minimal templates tailored for software engineers, data scientists, and product managers.",
+    "price": 29,
+    "period": "one-time",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "40+ tech-focused layouts",
+      "GitHub & project showcase blocks",
+      "LaTeX & PDF source files"
+    ],
+    "icon": "code"
+  },
+  {
+    "id": 5,
+    "name": "Creative Portfolio Pass",
+    "description": "Visual-first resume and case study templates built for UI/UX designers and marketers.",
+    "price": 12,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "60+ visual templates",
+      "Custom color & font tokens",
+      "Interactive web link sharing",
+      "High-res PDF export"
+    ],
+    "icon": "palette"
+  },
+  {
+    "id": 6,
+    "name": "Agency & Coach License",
+    "description": "Multi-client workspace for career coaches, recruiters, and university placement teams.",
+    "price": 249,
+    "period": "yearly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Up to 50 client profiles",
+      "White-label PDF exports",
+      "Team collaboration tools",
+      "Bulk ATS score checker"
+    ],
+    "icon": "users"
+  },
+  {
+    "id": 7,
+    "name": "Cover Letter Bundle",
+    "description": "Matching cover letter and follow-up email templates engineered to pair with any resume.",
+    "price": 14,
+    "period": "one-time",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "50+ matching cover letters",
+      "Cold outreach email scripts",
+      "Google Docs & Word compatible"
+    ],
+    "icon": "mail"
+  },
+  {
+    "id": 8,
+    "name": "All-Access Career Club",
+    "description": "Everything included—templates, interview prep flashcards, salary negotiation scripts, and updates.",
+    "price": 89,
+    "period": "yearly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "All 200+ templates included",
+      "Mock interview question bank",
+      "Monthly template drops",
+      "Export to PDF, DOCX & JSON"
+    ],
+    "icon": "sparkles"
+  }
+]
