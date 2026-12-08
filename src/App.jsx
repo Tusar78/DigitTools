@@ -6,6 +6,7 @@ import Products from './Components/Products/Products';
 import Step from './Steps/Step';
 import Pricing from './Components/Pricing/Pricing';
 import Workflow from './Components/Workflow/Workflow';
+import Footer from './Components/Footer/Footer';
 
 // Navigation Path
 const navItems = [
@@ -46,6 +47,7 @@ const App = () => {
       <Step />
       <Pricing />
       <Workflow />
+      <Footer navItems={navItems} />
     </div>
   );
 };

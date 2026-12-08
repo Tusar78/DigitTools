@@ -9,6 +9,12 @@ import logoLightImg from "./logo-light.svg";
 import ringImg from "./ring.png";
 import promoVideo from "./promoVideo.mp4";
 
+// Social Media Image
+import facebookImg from "./Facebook.svg";
+import twitterImg from "./Twitter.svg";
+import instagramImg from "./Instagram.svg";
+
+
 // Products Photo
 import designToolImg from "./products/design-tool.png";
 import operationImg from "./products/operation.png";
@@ -33,5 +39,8 @@ export {
   logoImg,
   logoLightImg,
   ringImg,
-  promoVideo
+  promoVideo,
+  facebookImg,
+  twitterImg, 
+  instagramImg
 };
