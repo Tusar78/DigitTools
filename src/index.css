@@ -16,12 +16,18 @@
   --color-dglTertiary: #627382;
   --color-dglBorder: #f2f2f2; 
   --color-dglLight: #E1E7FF; 
+  --color-dglSectionBG: #F9FAFC; 
 
   /* --- Gradients --- */
   --gradient-primary: linear-gradient(
     to right,
     rgba(79, 57, 246, 1) 0%,
     rgba(149, 20, 250, 1) 100%
+  );
+  --gradient-primary-10: linear-gradient(
+    to right,
+    color-mix(in srgb, #4F39F6 10%, transparent) 0%,
+    color-mix(in srgb, #9514FA 10%, transparent) 100%
   );
 
   /* --- Font Families --- */

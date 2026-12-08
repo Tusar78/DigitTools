@@ -3,6 +3,7 @@ import Navbar from './Components/Navbar/Navbar';
 import Hero from './Components/Hero/Hero';
 import Stat from './Components/Stat/Stat';
 import Products from './Components/Products/Products';
+import Step from './Steps/Step';
 
 // Navigation Path
 const navItems = [
@@ -40,6 +41,7 @@ const App = () => {
       <Hero />
       <Stat />
       <Products />
+      <Step />
     </div>
   );
 };
