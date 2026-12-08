@@ -1,5 +1,6 @@
 import React from "react";
 import { logoImg, shoppingCartImg } from "../../assets/Images";
+import Button from "../Button/Button";
 
 const Navbar = ({ navItems }) => {
   return (
@@ -73,9 +74,7 @@ const Navbar = ({ navItems }) => {
                 >
                   Login
                 </a>
-                <button className="bg-[image:var(--gradient-primary)] rounded-full text-white font-semibold py-[12.5px] px-4 cursor-pointer">
-                  Get Started
-                </button>
+                <Button>Get Started</Button>
               </div>
             </div>
           </div>
