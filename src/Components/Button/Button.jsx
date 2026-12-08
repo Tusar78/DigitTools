@@ -1,6 +1,4 @@
 const Button = ({ children, size, width, textColor, bgColor }) => {
-  console.log(textColor);
-  console.log(bgColor);
 
   return size === "medium" ? (
     <button
