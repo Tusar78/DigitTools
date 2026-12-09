@@ -3,7 +3,7 @@ import Product from "../Product/Product";
 import Cart from "../Cart/Cart";
 
 const Products = ({ setCartValue, carts, setCarts }) => {
-  const [products, setProducts] = useState([]);  
+  const [products, setProducts] = useState([]);
   const [activeTab, setActiveTab] = useState("product");
 
   useEffect(() => {
@@ -34,23 +34,28 @@ const Products = ({ setCartValue, carts, setCarts }) => {
     }
 
     // Update total badge count]
-  
+
     setCartValue((prevCartValue) => prevCartValue + cartValue);
   };
 
   const handleQuantity = (id, type) => {
-    setCarts(prevCarts => 
-      prevCarts.map(
-        item => {
+    setCarts((prevCarts) =>
+      prevCarts
+        .map((item) => {
           if (item.id == id) {
-            const newQuantity = type === 'plus' ? item.quantity+1: item.quantity-1
-            return {...item, quantity: newQuantity}
+            const newQuantity =
+              type === "plus" ? item.quantity + 1 : item.quantity - 1;
+            return { ...item, quantity: newQuantity };
           }
-          return item
-        }
-      ).filter(item => item.quantity > 0)
-    )    
-  }
+          return item;
+        })
+        .filter((item) => item.quantity > 0),
+    );
+  };
+
+  const handleRemove = (id) => {
+    setCarts(prevCart => prevCart.filter(item => item.id !== id))
+  };
 
   return (
     <section className="products py-16 md:py-24">
@@ -96,7 +101,12 @@ const Products = ({ setCartValue, carts, setCarts }) => {
                 ))}
               </div>
             ) : (
-              <Cart carts={carts} handleQuantity={handleQuantity} />
+              <Cart
+                handleRemove={handleRemove}
+                carts={carts}
+                handleQuantity={handleQuantity}
+                setCarts={setCarts}
+              />
             )}
           </div>
         </div>

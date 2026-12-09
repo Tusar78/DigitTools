@@ -26,8 +26,8 @@ const iconMap = {
   mic: Mic,
 };
 
-const Cart = ({ carts, handleQuantity }) => {
-  console.log(carts);
+const Cart = ({ carts, handleQuantity,handleRemove, setCarts }) => {
+
 
   return (
     <section className="cart py-10">
@@ -40,7 +40,9 @@ const Cart = ({ carts, handleQuantity }) => {
             </h2>
 
             {/* Cart Items List */}
-            <div className={`${carts.length ? 'flex flex-col gap-4 mt-4' : ''}`}>
+            <div
+              className={`${carts.length ? "flex flex-col gap-4 mt-4" : ""}`}
+            >
               {carts.map((cart) => (
                 <div className="flex items-center justify-between bg-[#F9FAFC] rounded-2xl p-4 sm:p-5">
                   <div className="flex items-center gap-4">
@@ -52,27 +54,48 @@ const Cart = ({ carts, handleQuantity }) => {
                         {cart.name}
                       </h3>
                       <div className="text-regular text-dglTertiary font-medium flex gap-4">
-                        ${cart.price} x {cart.quantity} = ${cart.price * cart.quantity} 
-                       <div className="flex gap-2">
-                          <span onClick={() => handleQuantity(cart.id, 'plus')} className="w-6 h-6 border border-[#7C3AED] flex items-center justify-center rounded-[4px] text-[#7C3AED] hover:bg-[#7C3AED] hover:text-white cursor-pointer">+</span>
-                          <span onClick={() => handleQuantity(cart.id,'minus')}  className="w-6 h-6 border border-[#7C3AED] flex items-center justify-center rounded-[4px] text-[#7C3AED] hover:bg-[#7C3AED] hover:text-white cursor-pointer">-</span>
-                        </div> 
+                        ${cart.price} x {cart.quantity} = $
+                        {cart.price * cart.quantity}
+                        <div className="flex gap-2">
+                          <span
+                            onClick={() => handleQuantity(cart.id, "plus")}
+                            className="w-6 h-6 border border-[#7C3AED] flex items-center justify-center rounded-[4px] text-[#7C3AED] hover:bg-[#7C3AED] hover:text-white cursor-pointer"
+                          >
+                            +
+                          </span>
+                          <span
+                            onClick={() => handleQuantity(cart.id, "minus")}
+                            className="w-6 h-6 border border-[#7C3AED] flex items-center justify-center rounded-[4px] text-[#7C3AED] hover:bg-[#7C3AED] hover:text-white cursor-pointer"
+                          >
+                            -
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </div>
 
-                  <button className="text-regular font-bold text-[#FF3980] hover:underline cursor-pointer">
+                  <button
+                    onClick={() => handleRemove(cart.id)}
+                    className="text-regular font-bold text-[#FF3980] hover:underline cursor-pointer"
+                  >
                     Remove
                   </button>
                 </div>
               ))}
             </div>
 
-            {carts.length ? (<div className="w-full flex flex-col gap-4">
+            {carts.length ? (
+              <div className="w-full flex flex-col gap-4">
                 {/* Total Row */}
                 <div className="flex items-center justify-between pt-2">
                   <span className="text-regular text-dglTertiary">Total:</span>
-                  <span className="text-h5 font-bold text-dglPrimary">$78</span>
+                  <span className="text-h5 font-bold text-dglPrimary">
+                    $
+                    {carts.reduce(
+                      (total, item) => total + item.price * item.quantity,
+                      0,
+                    )}
+                  </span>
                 </div>
 
                 {/* Checkout Button */}
@@ -81,10 +104,14 @@ const Cart = ({ carts, handleQuantity }) => {
                   size="medium"
                   bgColor="bg-[image:var(--gradient-primary)]"
                   textColor="text-white"
+                  onClick={() => setCarts([])}
                 >
                   Proceed To Checkout
                 </Button>
-              </div>): ('')}
+              </div>
+            ) : (
+              ""
+            )}
           </div>
         </div>
       </div>
