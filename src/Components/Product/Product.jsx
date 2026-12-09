@@ -25,8 +25,8 @@ const iconMap = {
   mic: Mic,
 };
 
-const Product = ({ product }) => {
-  const { name, description, price, period, tag, tagType, features, icon } =
+const Product = ({ product, handleCarts }) => {
+  const { id, name, description, price, period, tag, tagType, features, icon } =
     product;
 
     const Icon = iconMap[icon] || Sparkles;
@@ -106,6 +106,7 @@ const Product = ({ product }) => {
         size="py-3 px-6"
         bgColor="bg-[image:var(--gradient-primary)]"
         textColor="text-white"
+        onClick={() => handleCarts(id)}
       >
         Buy Now
       </Button>

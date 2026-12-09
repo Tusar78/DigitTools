@@ -38,14 +38,17 @@ const navItems = [
 ];
 
 const App = () => {
-  const [cartValue, setCartValue] = useState(1);
+  const [carts, setCarts] = useState([]);
+
+  const cartValue = carts.reduce((total, item) => total + item.quantity, 0);
+  
 
   return (
     <div className='main'>
-      <Navbar cart={cartValue} navItems={navItems} />
+      <Navbar cartValue={cartValue} navItems={navItems} />
       <Hero />
       <Stat />
-      <Products />
+      <Products carts={carts} setCarts={setCarts} />
       <Step />
       <Pricing />
       <Workflow />
