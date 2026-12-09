@@ -35,7 +35,6 @@ const Products = ({ setCartValue, carts, setCarts }) => {
 
     // Update total badge count]
 
-    setCartValue((prevCartValue) => prevCartValue + cartValue);
   };
 
   const handleQuantity = (id, type) => {

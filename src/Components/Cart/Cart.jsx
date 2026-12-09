@@ -1,34 +1,8 @@
-import React from "react";
 import Button from "../Button/Button";
 
-import {
-  FileText,
-  Briefcase,
-  Award,
-  Code,
-  Palette,
-  Users,
-  Mail,
-  Sparkles,
-  Mic,
-  PenTool,
-} from "lucide-react";
+import { PenTool } from "lucide-react";
 
-const iconMap = {
-  "file-text": FileText,
-  briefcase: Briefcase,
-  award: Award,
-  code: Code,
-  palette: Palette,
-  users: Users,
-  mail: Mail,
-  sparkles: Sparkles,
-  mic: Mic,
-};
-
-const Cart = ({ carts, handleQuantity,handleRemove, setCarts }) => {
-
-
+const Cart = ({ carts, handleQuantity, handleRemove, setCarts }) => {
   return (
     <section className="cart py-10">
       <div className="global-padding">
