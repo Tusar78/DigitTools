@@ -7,6 +7,8 @@ import Step from './Steps/Step';
 import Pricing from './Components/Pricing/Pricing';
 import Workflow from './Components/Workflow/Workflow';
 import Footer from './Components/Footer/Footer';
+import Testimonials from './Components/Testimonials/Testimonials';
+import Faq from './Components/Faq/Faq';
 
 // Navigation Path
 const navItems = [
@@ -51,6 +53,8 @@ const App = () => {
       <Products carts={carts} setCarts={setCarts} />
       <Step />
       <Pricing />
+      <Testimonials />
+      <Faq />
       <Workflow />
       <Footer navItems={navItems} />
     </div>
