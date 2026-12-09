@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Navbar from './Components/Navbar/Navbar';
 import Hero from './Components/Hero/Hero';
 import Stat from './Components/Stat/Stat';
@@ -38,9 +38,11 @@ const navItems = [
 ];
 
 const App = () => {
+  const [cartValue, setCartValue] = useState(1);
+
   return (
     <div className='main'>
-      <Navbar navItems={navItems} />
+      <Navbar cart={cartValue} navItems={navItems} />
       <Hero />
       <Stat />
       <Products />

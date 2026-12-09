@@ -1,22 +1,69 @@
-import React from 'react';
+import React, { useEffect, useState } from "react";
+import Product from "../Product/Product";
+import Cart from "../Cart/Cart";
 
 const Products = () => {
-    return (
-        <section className='products'>
-            <div className="global-padding">
-                <div className="container-regular">
-                    <div>
-                        <h2>Premium Digital Tools</h2>
-                        <p>Choose from our curated collection of premium digital products designed to boost your productivity and creativity.</p>
-                        <div>
-                            <button>Products</button>
-                            <button>Cart <span>(2)</span></button>
-                        </div>
-                    </div>
-                </div>
+  const [products, setProducts] = useState([]);
+  const [cart, setCart] = useState([]);
+  const [activeTab, setActiveTab] = useState("product");
+
+  useEffect(() => {
+    fetch("/products.json")
+      .then((res) => res.json())
+      .then((data) => setProducts(data));
+  }, []);
+
+  const handleActiveTab = (value) => {
+    setActiveTab(value);
+  };
+
+  return (
+    <section className="products py-16 md:py-24">
+      <div className="global-padding">
+        <div className="container-regular">
+          <div className="flex flex-col gap-12">
+            {/* Section Header & Static Toggle Pill */}
+            <div className="flex flex-col items-center text-center gap-4 max-w-[600px] mx-auto">
+              <h2 className="text-h3 text-dglPrimary font-black">
+                Premium Digital Tools
+              </h2>
+              <p className="text-regular text-dglTertiary">
+                Choose from our curated collection of premium digital products
+                designed to boost your productivity and creativity.
+              </p>
+
+              {/* Toggle Tab UI (Static as requested) */}
+              <div className="inline-flex items-center p-1 bg-white border border-dglBorder rounded-full mt-2">
+                <button
+                  onClick={() => handleActiveTab("product")}
+                  className={`px-6 py-[14px] rounded-full text-regular ${activeTab === 'product' ? "font-bold text-white bg-[image:var(--gradient-primary)] cursor-pointer shadow-[0_3px_8px_0px_rgba(97,07,236,0.30)]":"font-normal"}`}
+                >
+                  Products
+                </button>
+                <button
+                  onClick={() => handleActiveTab("cart")}
+                   className={`px-6 py-[14px] rounded-full text-regular ${activeTab === 'cart' ? "font-bold text-white bg-[image:var(--gradient-primary)] cursor-pointer shadow-[0_3px_8px_0px_rgba(97,07,236,0.30)]":"font-normal"}`}
+                >
+                  Cart <span>(2)</span>
+                </button>
+              </div>
             </div>
-        </section>
-    );
+
+            {/* 3-Column Product Grid */}
+            {
+              activeTab === 'product' ? <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px]">
+              {products.map((product) => (
+                <Product key={product.id} product={product} />
+              ))}
+            </div> : <Cart />
+            }
+
+           
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 };
 
 export default Products;

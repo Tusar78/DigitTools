@@ -2,7 +2,7 @@ import React from "react";
 import { logoImg, shoppingCartImg } from "../../assets/Images";
 import Button from "../Button/Button";
 
-const Navbar = ({ navItems }) => {
+const Navbar = ({ navItems, cartValue }) => {
   return (
     <section className="section-navbar border-b border-b-dglBorder">
       <div className="global-padding">
@@ -64,9 +64,13 @@ const Navbar = ({ navItems }) => {
                     src={shoppingCartImg}
                     alt="Shopping Cart Icon"
                   />
-                  <span className="absolute text-[10px] bg-dglSecondary w-4 h-4 flex items-center justify-center text-white rounded-full -top-3 -right-2.5">
-                    3
-                  </span>
+                  
+                  {
+                    cartValue ? <span className="absolute text-[10px] bg-dglSecondary w-4 h-4 flex items-center justify-center text-white rounded-full -top-3 -right-2.5">
+                      {cartValue}
+                    </span> : ''
+                  }
+                 
                 </div>
                 <a
                   href="/login"
@@ -74,7 +78,13 @@ const Navbar = ({ navItems }) => {
                 >
                   Login
                 </a>
-                <Button>Get Started</Button>
+                <Button
+                  size="normal"
+                  textColor="text-white"
+                  bgColor="bg-[image:var(--gradient-primary)]"
+                >
+                  Get Started
+                </Button>
               </div>
             </div>
           </div>

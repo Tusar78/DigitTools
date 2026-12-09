@@ -123,5 +123,21 @@
       "Export to PDF, DOCX & JSON"
     ],
     "icon": "sparkles"
+  },
+  {
+    "id": 9,
+    "name": "Interview Prep Pro",
+    "description": "AI mock interviews, behavioral answer frameworks, and company-specific question guides.",
+    "price": 24,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "AI voice mock interviews",
+      "500+ real company questions",
+      "STAR method answer builder",
+      "Performance feedback report"
+    ],
+    "icon": "mic"
   }
 ]
