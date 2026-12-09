@@ -4,7 +4,7 @@ import StepCard from "./StepCard";
 
 const Step = () => {
   return (
-    <section className="step bg-dglSectionBG">
+    <section id="steps" className="step bg-dglSectionBG">
       <div className="global-padding">
         <div className="container-regular">
           <div className="flex flex-col gap-10 py-[120px]">

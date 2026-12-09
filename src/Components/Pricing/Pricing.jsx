@@ -60,7 +60,7 @@ const pricingPlans = [
 
 const Pricing = () => {
   return (
-    <section className="pricing py-[120px]">
+    <section id="pricing" className="pricing py-[120px]">
       <div className="global-padding">
         <div className="container-regular">
           <div className="flex flex-col gap-10">

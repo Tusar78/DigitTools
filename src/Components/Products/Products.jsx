@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
 import Product from "../Product/Product";
 import Cart from "../Cart/Cart";
+import { toast } from "react-toastify";
 
-const Products = ({ setCartValue, carts, setCarts }) => {
+const Products = ({ carts, setCarts }) => {
   const [products, setProducts] = useState([]);
   const [activeTab, setActiveTab] = useState("product");
 
@@ -25,19 +26,20 @@ const Products = ({ setCartValue, carts, setCarts }) => {
           item.id === id ? { ...item, quantity: item.quantity + 1 } : item,
         ),
       );
+      toast.info(`Updated "${existingItem.name}" quantity (${existingItem.quantity + 1})`);
     } else {
       const selectedProduct = products.find((product) => product.id === id);
       setCarts((prevCart) => [
         ...prevCart,
         { ...selectedProduct, quantity: 1 },
       ]);
+      toast.success(`"${selectedProduct.name}" added to cart`);
     }
-
-    // Update total badge count]
-
   };
 
   const handleQuantity = (id, type) => {
+    const targetItem = carts.find((item) => item.id == id);
+
     setCarts((prevCarts) =>
       prevCarts
         .map((item) => {
@@ -50,14 +52,24 @@ const Products = ({ setCartValue, carts, setCarts }) => {
         })
         .filter((item) => item.quantity > 0),
     );
+
+    // If quantity was 1 and user clicked minus, notify removal
+    if (targetItem && type === "minus" && targetItem.quantity === 1) {
+      toast.warn(`"${targetItem.name}" removed from cart`);
+    }
   };
 
   const handleRemove = (id) => {
-    setCarts(prevCart => prevCart.filter(item => item.id !== id))
+    const targetItem = carts.find((item) => item.id === id);
+    setCarts((prevCart) => prevCart.filter((item) => item.id !== id));
+
+    if (targetItem) {
+      toast.error(`"${targetItem.name}" removed from cart`);
+    }
   };
 
   return (
-    <section className="products py-16 md:py-24">
+    <section id="products" className="products py-16 md:py-24">
       <div className="global-padding">
         <div className="container-regular">
           <div className="flex flex-col gap-12">
@@ -105,6 +117,7 @@ const Products = ({ setCartValue, carts, setCarts }) => {
                 carts={carts}
                 handleQuantity={handleQuantity}
                 setCarts={setCarts}
+                onBrowseProducts={() => setActiveTab("product")}
               />
             )}
           </div>

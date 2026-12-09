@@ -48,9 +48,7 @@ const Faq = () => {
         <div className="container-regular">
           {/* Section Header */}
           <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
-            <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold bg-purple-50 text-[#7C3AED] border border-purple-100 mb-4">
-              FAQ
-            </span>
+            
             <h2 className="text-3xl md:text-4xl font-bold text-dglPrimary mb-4">
               Frequently Asked Questions
             </h2>
