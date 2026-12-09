@@ -2,8 +2,8 @@
 
 A responsive digital tools marketplace and SaaS landing page built with React and Tailwind CSS. Designed to combine clean product storytelling with an interactive e-commerce cart experience—allowing users to browse curated digital assets, watch product walkthroughs, manage quantities in real time, authenticate via modal, and apply promo discounts with instant toast notifications.
 
-🔗 **Live Demo:** [Add your Netlify URL here]  
-📂 **Repository:** [Add your GitHub Repo URL here]
+🔗 **Live Demo:** https://tusr-digitools.netlify.app/
+📂 **Repository:** https://github.com/Tusar78/DigitTools
 
 ---
 
